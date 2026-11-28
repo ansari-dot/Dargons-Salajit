@@ -5,15 +5,6 @@ export default function LabReportsPage() {
   return (
     <div className="tm-page">
     <div className="tm-sale">MID-SEASON SALE UP TO 70% OFF. USE CODE: "SALE70". <a href="/shop">SHOP NOW</a></div>
-    <header className="tm-header">
-    <div className="tm-logo"><strong>Palses</strong><span>PURE WELLNESS</span></div>
-    <div className="tm-header-main">
-    <div className="tm-topline"><span>Order online or call us <b>+92 300 1234567</b></span><span className="tm-search">Search all products…</span></div>
-    <nav className="tm-nav" aria-label="Main">
-    <a href="/">Home</a><a href="/about">About</a><a href="/shop">Shop</a><a href="/gallery">Gallery</a><a href="/blogs">Blogs</a><a href="/calculator">Calculator</a><a href="/certifications">Certifications</a><a href="/lab-reports" className="is-active">Lab Reports</a><a href="/trademark">Trademark</a><a href="/contact-us">Contact Us</a>
-    </nav>
-    </div>
-    </header>
     <section className="tm-hero">
     <div className="tm-eyebrow">● Independent Testing</div>
     <h1 className="tm-title">Lab Reports</h1>
@@ -173,14 +164,6 @@ export default function LabReportsPage() {
     <p>This ensures product safety, purity, mineral integrity, and long-term stability.</p>
     <div className="lr-tag">End of Report</div>
     </section>
-    <footer className="tm-footer">
-    <div className="tm-footer-grid">
-    <div><h5>Information</h5>+92 333 807 1123<br />Support@healingshilajit.com</div>
-    <div><h5>Site Address</h5>House 67, Abubaker Street, Usmanabad, Abbottabad, 22010, Pakistan</div>
-    <div><h5>Office Address</h5>Himalayan Healing Pty, unit 8/49-51 Isabella Street, North Parramatta, NSW 2151, Australia</div>
-    </div>
-    <p className="tm-legal"><b>FDA Disclaimer:</b> These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.<br />© 2025 Healing Shilajit™ Trademarks &amp; Brands are the Property of their Respective Brand</p>
-    </footer>
     </div>
   );
 }
