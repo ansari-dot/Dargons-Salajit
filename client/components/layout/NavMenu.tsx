@@ -15,6 +15,7 @@ export default function NavMenu() {
     { href: '/blogs', label: 'BLOGS' },
     { href: '/calculator', label: 'CALCULATOR' },
     { href: '/certificates', label: 'CERTIFICATIONS' },
+    { href: '/lab-reports', label: 'LAB REPORTS' },
     { href: '/trademark', label: 'TRADEMARK' },
     { href: '/contact', label: 'CONTACT US' },
   ];

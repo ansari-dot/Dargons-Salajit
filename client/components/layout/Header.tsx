@@ -61,6 +61,7 @@ export default function Header() {
               style={{ objectFit: 'contain' }}
               priority
             />
+            <br/>
             <span className="header__brand-name">Dragon Shilajit</span>
           </Link>
         </div>

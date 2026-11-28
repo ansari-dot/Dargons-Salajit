@@ -19,6 +19,7 @@ export default function NavDrawer() {
     { href: '/blogs', label: 'Blogs' },
     { href: '/calculator', label: 'Calculator' },
     { href: '/certificates', label: 'Certifications' },
+    { href: '/lab-reports', label: 'Lab Reports' },
     { href: '/trademark', label: 'Trademark' },
     { href: '/contact', label: 'Contact Us' },
   ];

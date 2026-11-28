@@ -135,7 +135,7 @@ img {
 }
 
 .header__logo {
-  display: flex;
+ 
   align-items: center;
   gap: 10px;
   text-decoration: none;
@@ -147,6 +147,8 @@ img {
   width: auto;
   object-fit: contain;
   transition: transform 0.25s ease;
+  display: block;
+  margin:0px auto;
 }
 
 .header__brand-name {
